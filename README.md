@@ -86,9 +86,9 @@ Codex スキル本体は `skill/review-outward-language/` です。README と `e
 
 ### ライセンス
 
-ライセンスはまだ設定していません。
+このリポジトリは MIT License で公開しています。
 
-第三者による再利用を明確に許可する場合は、MIT、Apache-2.0 など、目的に合うライセンスを追加してください。
+詳細は [LICENSE](LICENSE) を参照してください。
 
 ---
 
@@ -178,6 +178,6 @@ The actual Codex skill is the `skill/review-outward-language/` folder. The repos
 
 ### License
 
-No license has been selected yet.
+This repository is published under the MIT License.
 
-Before encouraging third-party reuse, add an explicit license such as MIT, Apache-2.0, or another license appropriate for your intended use.
+See [LICENSE](LICENSE) for details.
