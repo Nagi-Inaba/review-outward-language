@@ -1,0 +1,4 @@
+interface:
+  display_name: "Outward Language Review"
+  short_description: "Review outputs for inward-facing phrasing"
+  default_prompt: "Use $review-outward-language to review this draft for inward-facing phrasing and suggest outward-facing revisions."
